@@ -71,7 +71,7 @@ const Profile = () => {
               <dt>LinkedIn</dt>
               <dd>
                 <a
-                  href="https://www.linkedin.com/"
+                  href="https://www.linkedin.com/company/lu-med/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="contact-linkedin"

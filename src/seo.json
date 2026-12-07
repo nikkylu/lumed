@@ -1,0 +1,29 @@
+{
+  "site": "https://lu-med.com",
+  "brand": "Lumed",
+  "pages": {
+    "/": { "title": "Lumed — Medical Devices & Dressings | CE / ISO Certified", "description": "Lumed — premium medical devices and dressings supplier. CE, ISO, EN and ASTM certified products. Trusted partner for European distributors and hospitals." },
+    "/Premium": { "title": "Premium Recommended Medical Products", "description": "Lumed's flagship selection of medical consumables — top-grade quality, CE certified." },
+    "/Needle": { "title": "Syringes & Needles", "description": "Disposable, safety and insulin syringes and needles — ISO 7886 / ISO 7864 compliant." },
+    "/Infusion": { "title": "Infusion Sets & IV Accessories", "description": "IV infusion sets and accessories — ISO 8536 compliant, from Lumed." },
+    "/Blood": { "title": "Blood Collection, Transfusion & Filtering", "description": "Vacuum blood collection tubes, blood bags and filtration systems." },
+    "/Drain": { "title": "Drainage Bags, Tubes & Irrigation", "description": "Urinary bags, surgical drainage and irrigation sets." },
+    "/Thermo": { "title": "Medical Thermometers", "description": "Mercury-free oval and digital clinical thermometers — ISO 12470-1." },
+    "/Sphy": { "title": "Diagnostic Instruments", "description": "Sphygmomanometers, stethoscopes, tourniquets and ID bands." },
+    "/Glove": { "title": "Surgical Gloves & Condoms", "description": "Latex and nitrile surgical and examination gloves, condoms — EN 455, ASTM 3577, ISO 4074." },
+    "/Blade": { "title": "Surgical Blades, Scalpels & Sutures", "description": "Surgical blades, scalpels, sutures and sterilization swabs." },
+    "/Device": { "title": "Surgical Device Kits", "description": "Pre-assembled surgical device kits for clinical procedures." },
+    "/Dressing": { "title": "Surgical Dressing & Device Kits", "description": "Specialty surgical dressing kits across all major surgical disciplines." },
+    "/Dental": { "title": "Dental Products & Kits", "description": "Dental consumables and instrument sets for dental clinics." },
+    "/Breath": { "title": "Breathing Circuits & Tubes", "description": "Breathing circuits, endotracheal tubes, tracheostomy tubes, suction catheters and masks." },
+    "/Gauze": { "title": "Cotton & Gauze", "description": "Sterile and non-sterile cotton and gauze products in a wide format range." },
+    "/Paris": { "title": "Casting & Orthopaedic Bandages", "description": "Plaster of Paris, synthetic casting tape and orthopaedic padding." },
+    "/Band": { "title": "Elastic Bandages", "description": "Crepe, cohesive and compression elastic bandages." },
+    "/Wound": { "title": "Wound Dressings", "description": "Sterile wound dressings — film, foam, hydrocolloid and more." },
+    "/Tape": { "title": "Adhesive Tapes", "description": "Surgical, paper, silk and transparent medical adhesive tapes." },
+    "/Glown": { "title": "Gowns, Face Masks & PPE", "description": "Surgical and isolation gowns, face masks, shields and other PPE." },
+    "/News": { "title": "News & Updates", "description": "Latest news, trade shows and product updates from Lumed." },
+    "/Profile": { "title": "Company Profile & Contact", "description": "About Hangzhou Lumed Commercial Co., Ltd. — medical consumables supplier since 2009. Contact us for quotes." },
+    "/Other": { "title": "Health Products", "description": "Additional consumer health products and consumables from Lumed.", "noindex": true }
+  }
+}

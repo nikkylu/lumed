@@ -2,6 +2,25 @@ import { Outlet, Link, NavLink, useLocation } from "react-router-dom";
 import { useState, useEffect } from "react";
 import "./Layout.css";
 import logo from "../sources/logo.png";
+import seo from "../seo.json";
+
+function setHead(pathname) {
+  const route = pathname.replace(/\/+$/, "") || "/";
+  const meta = seo.pages[route];
+  const url = seo.site + (meta ? route : "/");
+  if (meta) {
+    document.title = route === "/" ? meta.title : `${meta.title} | ${seo.brand}`;
+    const desc = document.querySelector('meta[name="description"]');
+    if (desc) desc.setAttribute("content", meta.description);
+  }
+  let link = document.querySelector('link[rel="canonical"]');
+  if (!link) {
+    link = document.createElement("link");
+    link.setAttribute("rel", "canonical");
+    document.head.appendChild(link);
+  }
+  link.setAttribute("href", url);
+}
 
 const Layout = () => {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -10,6 +29,7 @@ const Layout = () => {
   useEffect(() => {
     setMenuOpen(false);
     window.scrollTo(0, 0);
+    setHead(location.pathname);
   }, [location.pathname]);
 
   return (
@@ -79,7 +99,7 @@ const Layout = () => {
             <div className="social-row">
               <span className="social-row__label">Follow us</span>
               <a
-                href="https://www.linkedin.com/"
+                href="https://www.linkedin.com/company/lu-med/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="social-link"
