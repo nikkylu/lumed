@@ -12,7 +12,7 @@ const Infusion = () => {
 <div className="Home">
     <div>Infusions</div>
     <div className="Home-con">
-    <img src={image1} className="Home-sp"/>
+    <img src={image1} className="Home-sp" alt="Disposable Infusion Set, sterile, ISO 8536/4, CE"/>
     <div className="Home-s">
         <div>Disposable Infusion Set, sterile, ISO 8536/4, CE</div>
         <div>for use with gravity, latex-free, with or without DEHP,</div>
@@ -21,7 +21,7 @@ const Infusion = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image2} className="Home-sp"/>
+    <img src={image2} className="Home-sp" alt="Disposable Infusion Set, sterile, ISO 8536/8"/>
     <div className="Home-s">
         <div>Disposable Infusion Set, sterile, ISO 8536/8,</div>
         <div>for use with infusion pumps, latex-free, with</div>
@@ -30,14 +30,14 @@ const Infusion = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image3} className="Home-sp"/>
+    <img src={image3} className="Home-sp" alt="Disposable Burette Infusion set, sterile, ISO 8536-5:2004, CE"/>
     <div className="Home-s">
         <div>Disposable Burette Infusion set, sterile, ISO 8536-5:2004, CE</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image4} className="Home-sp"/>
+    <img src={image4} className="Home-sp" alt="Disposable Scalp Vein Set, sterile, ISO 8536/4, CE"/>
     <div className="Home-s">
         <div>Disposable Scalp Vein Set, sterile, ISO 8536/4, CE</div>
         <div>usual or safety type, 18G-27G, luer or luer lock</div>
@@ -45,7 +45,7 @@ const Infusion = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image5} className="Home-sp"/>
+    <img src={image5} className="Home-sp" alt="I.V.Cannula, sterile, ISO 7864, ISO 10555-5, CE"/>
     <div className="Home-s">
         <div>I.V.Cannula, sterile, ISO 7864, ISO 10555-5, CE</div>
         <div>14G-24G</div>
@@ -54,7 +54,7 @@ const Infusion = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image6} className="Home-sp"/>
+    <img src={image6} className="Home-sp" alt="Fixation Dressing for I.V.Cannula, sterile, CE"/>
     <div className="Home-s">
         <div>Fixation Dressing for I.V.Cannula, sterile, CE</div>
         <div>Size: 6cm x 8cm, non-woven or transparent film,</div>
@@ -63,7 +63,7 @@ const Infusion = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image7} className="Home-sp"/>
+    <img src={image7} className="Home-sp" alt="3-Way Stopcock, sterile, CE"/>
     <div className="Home-s">
         <div>3-Way Stopcock, sterile, CE</div>
     </div>

@@ -20,7 +20,7 @@ import p from "./components/pic/Various Dental Products & Kits.jpeg";
 import q from "./components/pic/Various Surgical Device Kits.jpeg";
 import r from "./components/pic/Various Surgical Dressing Device Kits.jpeg";
 import s from "./components/pic/Various Wound Dressings.jpeg";
-import t from "./components/pic/Other.png";
+// import t from "./components/pic/Other.png";
 
 const categories = [
   { to: "/Premium",  img: j, title: "Premium Recommended",                desc: "Our flagship selection — top-grade quality, CE certified.", featured: true },

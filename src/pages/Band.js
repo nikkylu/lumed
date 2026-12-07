@@ -13,7 +13,7 @@ const Band = () => {
   <div className="Home">
     <div>Elastic Bandages</div>
       <div className="Home-con">
-      <img src={a} className="Home-sp"/>
+      <img src={a} className="Home-sp" alt="Self-adhesive Elastic Bandage, BP/HQ, CE"/>
       <div className="Home-s">
           <div>Self-adhesive Elastic Bandage, BP/HQ, CE</div>
           <div>pure cotton or non-woven fabrics and natural rubber, various sizes.</div>
@@ -22,7 +22,7 @@ const Band = () => {
   </div>
 
   <div className="Home-con">
-      <img src={b} className="Home-sp"/>
+      <img src={b} className="Home-sp" alt="Elastic Crepe Bandage, BP/HQ, CE"/>
       <div className="Home-s">
           <div>Elastic Crepe Bandage, BP/HQ, CE</div>
           <div>cotton+polyester, or 100% cotton, non-bleached, weight 75g/sqm or 90g/sqm, with/without aluminum clips or elastic clips.</div>
@@ -32,7 +32,7 @@ const Band = () => {
   </div>
 
   <div className="Home-con">
-      <img src={c} className="Home-sp"/>
+      <img src={c} className="Home-sp" alt="Elastic Plain Bandage, BP/HQ, CE"/>
       <div className="Home-s">
           <div>Elastic Plain Bandage, BP/HQ, CE</div>
           <div>cotton+polyester, or 100% cotton, non-bleached, with/without aluminum clips or elastic clips.</div>
@@ -42,7 +42,7 @@ const Band = () => {
   </div>
 
   <div className="Home-con">
-      <img src={d} className="Home-sp"/>
+      <img src={d} className="Home-sp" alt="Elastic Conforming Bandage (Elastic PBT Bandage), BP/HQ, CE"/>
       <div className="Home-s">
           <div>Elastic Conforming Bandage (Elastic PBT Bandage), BP/HQ, CE</div>
           <div>polyester and cotton, plain, white,</div>
@@ -52,7 +52,7 @@ const Band = () => {
   </div>
 
   <div className="Home-con">
-      <img src={e} className="Home-sp"/>
+      <img src={e} className="Home-sp" alt="Elastic Tubular Bandage, BP/HQ, CE"/>
       <div className="Home-s">
           <div>Elastic Tubular Bandage, BP/HQ, CE</div>
           <div>cotton + spandex, or 100% cotton, non-bleached, various sizes,</div>

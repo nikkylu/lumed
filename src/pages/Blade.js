@@ -30,7 +30,7 @@ const Blade = () => {
         Surgical Blades, Saclpels, and Sutures
     </div></div>
     <div className="Home-con">
-    <img src={image1} className="Home-sp"/>
+    <img src={image1} className="Home-sp" alt="Disposable Surgical Blades"/>
     <div className="Home-s">
         <div>Disposable Surgical Blades</div>
         <p>sterile, ISO 7740, CE</p>
@@ -39,7 +39,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image2} className="Home-sp"/>
+    <img src={image2} className="Home-sp" alt="Disposable Surgical Scalpels"/>
     <div className="Home-s">
         <div>Disposable Surgical Scalpels</div>
         <p>sterile, ISO 7740, CE</p>
@@ -49,7 +49,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image3} className="Home-sp"/>
+    <img src={image3} className="Home-sp" alt="Surgical Scissors"/>
     <div className="Home-s">
         <div>Surgical Scissors</div>
         <p>stainless steel, various sizes</p>
@@ -57,7 +57,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image4} className="Home-sp"/>
+    <img src={image4} className="Home-sp" alt="Surgical Forceps"/>
     <div className="Home-s">
         <div>Surgical Forceps</div>
         <p>stainless steel, various sizes</p>
@@ -65,7 +65,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image5} className="Home-sp"/>
+    <img src={image5} className="Home-sp" alt="Handles for Surgical Blades"/>
     <div className="Home-s">
         <div>Handles for Surgical Blades</div>
         <p>ISO 7740, CE</p>
@@ -74,7 +74,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image6} className="Home-sp"/>
+    <img src={image6} className="Home-sp" alt="Disposable Skin Stapler"/>
     <div className="Home-s">
         <div>Disposable Skin Stapler</div>
         <p>sterile, CE</p>
@@ -83,7 +83,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image7} className="Home-sp"/>
+    <img src={image7} className="Home-sp" alt="Disposable Skin Stapler Remover"/>
     <div className="Home-s">
         <div>Disposable Skin Stapler Remover</div>
         <p>stainless steel, with ABS handle</p>
@@ -91,7 +91,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image8} className="Home-sp"/>
+    <img src={image8} className="Home-sp" alt="Disposable Cord Clamp"/>
     <div className="Home-s">
         <div>Disposable Cord Clamp</div>
         <p>sterile</p>
@@ -99,7 +99,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image9} className="Home-sp"/>
+    <img src={image9} className="Home-sp" alt="Surgical Sutures"/>
     <div className="Home-s">
         <div>Surgical Sutures</div>
         <p>sterile, USP/BP, CE</p>
@@ -109,14 +109,14 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    {/* <img src={image10} className="Home-sp"/> */}
+    {/* <img src={image10} className="Home-sp" alt="Surgical Blades, Saclpels, and Sutures"/> */}
     <div className="Home-sl">
         <div>Sterilization Swabs</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image10} className="Home-sp"/>
+    <img src={image10} className="Home-sp" alt="Alcohol Prep Swabs"/>
     <div className="Home-s">
         <div>Alcohol Prep Swabs</div>
         <p>CE</p>
@@ -125,7 +125,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image11} className="Home-sp"/>
+    <img src={image11} className="Home-sp" alt="Alcohol Wipes"/>
     <div className="Home-s">
         <div>Alcohol Wipes</div>
         <p>in barrel</p>
@@ -134,7 +134,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image12} className="Home-sp"/>
+    <img src={image12} className="Home-sp" alt="Povidone-lodine Prep Pad"/>
     <div className="Home-s">
         <div>Povidone-lodine Prep Pad</div>
         <p>CE</p>
@@ -143,14 +143,14 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image13} className="Home-sp"/>
+    <img src={image13} className="Home-sp" alt="Povidone-lodine Paint(solution)"/>
     <div className="Home-s">
         <div>Povidone-lodine Paint(solution)</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image14} className="Home-sp"/>
+    <img src={image14} className="Home-sp" alt="Alcohol Swabsticks"/>
     <div className="Home-s">
         <div>Alcohol Swabsticks</div>
         <p>absorbent cotton buds, saturated with 70% isopropyl alcohol</p>
@@ -159,7 +159,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image15} className="Home-sp"/>
+    <img src={image15} className="Home-sp" alt="Povidone-lodine Swabsticks"/>
     <div className="Home-s">
         <div>Povidone-lodine Swabsticks</div>
         <p>absorbent cotton buds, saturated with povidone-lodine</p>
@@ -168,7 +168,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image16} className="Home-sp"/>
+    <img src={image16} className="Home-sp" alt="Cleaning Swab"/>
     <div className="Home-s">
         <div>Cleaning Swab</div>
         <p>absorbent cotton pad, saturated with 2% chlorhexidine and 75% isopropyl alcohol</p>
@@ -177,7 +177,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image17} className="Home-sp"/>
+    <img src={image17} className="Home-sp" alt="Protective Wipe"/>
     <div className="Home-s">
         <div>Protective Wipe</div>
         <p>isopropyl alcohol, butyl ester of PVM/MA copolymer, acetyl tribtyl citrate</p>
@@ -186,7 +186,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image18} className="Home-sp"/>
+    <img src={image18} className="Home-sp" alt="Adhesive Tape Remover Pad"/>
     <div className="Home-s">
         <div>Adhesive Tape Remover Pad</div>
         <p>non-woven pads, saturated with mineral oil, fragrance, PEG98(lanolin)</p>
@@ -194,7 +194,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image19} className="Home-sp"/>
+    <img src={image19} className="Home-sp" alt="Cleansing Towelette"/>
     <div className="Home-s">
         <div>Cleansing Towelette</div>
         <p>non-woven pads, saturated with 70% isopropyl alcohol</p>
@@ -202,7 +202,7 @@ const Blade = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image20} className="Home-sp"/>
+    <img src={image20} className="Home-sp" alt="Nailpolish Remover Wipe"/>
     <div className="Home-s">
         <div>Nailpolish Remover Wipe</div>
     </div>

@@ -24,7 +24,7 @@ const Tape = () => {
         <div>Cotton & Gauze</div>
 
 <div className="Home-con">
-    <img src={a} className="Home-sp"/>
+    <img src={a} className="Home-sp" alt="Cotton Absorbent Gauze, BP/USP/HQ, CE"/>
     <div className="Home-s">
         <div>Cotton Absorbent Gauze, BP/USP/HQ, CE</div>
         <div>40’s x 40’s, 12x8 / 15x10 / 18x14(13 threads/cm2) / 25x17(17 threads/cm2) mesh, etc.</div>
@@ -33,7 +33,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={b} className="Home-sp"/>
+    <img src={b} className="Home-sp" alt="Cotton Absorbent Gauze Swabs/Sponges, BP/USP/HQ, CE"/>
     <div className="Home-s">
         <div>Cotton Absorbent Gauze Swabs/Sponges, BP/USP/HQ, CE</div>
         <div>non-sterile/sterile, white/green, with/without x-ray detectable threads, various sizes</div>
@@ -41,7 +41,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={c} className="Home-sp"/>
+    <img src={c} className="Home-sp" alt="Absorbent Cotton Balls, BP/USP/HQ, CE"/>
     <div className="Home-s">
         <div>Absorbent Cotton Balls, BP/USP/HQ, CE</div>
         <div>non-sterile/sterile, white, with/without x-ray detectable threads, various sizes</div>
@@ -49,7 +49,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={e} className="Home-sp"/>
+    <img src={e} className="Home-sp" alt="Laparatomy Sponges, BP/USP/HQ, CE"/>
     <div className="Home-s">
         <div>Laparatomy Sponges, BP/USP/HQ, CE</div>
         <div>prewashed / non-prewashed, white, non-sterile/sterile, with/without x-ray detectable tapes/threads, with/without cotton loops, various sizes</div>
@@ -57,7 +57,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={f} className="Home-sp"/>
+    <img src={f} className="Home-sp" alt="Absorbent Gauze Bandages, BP/USP/HQ, CE"/>
     <div className="Home-s">
         <div>Absorbent Gauze Bandages, BP/USP/HQ, CE</div>
         <div>white open wow or self-edged, various sizes</div>
@@ -65,7 +65,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={g} className="Home-sp"/>
+    <img src={g} className="Home-sp" alt="Absorbent Cotton Wool, BP/HQ, CE"/>
     <div className="Home-s">
         <div>Absorbent Cotton Wool, BP/HQ, CE</div>
         <div>in rolls of 100g, 250g, 500g, 1000g</div>
@@ -73,7 +73,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={h} className="Home-sp"/>
+    <img src={h} className="Home-sp" alt="Zigzag Absorbent Cotton Wool, BP/HQ"/>
     <div className="Home-s">
         <div>Zigzag Absorbent Cotton Wool, BP/HQ</div>
         <div>50g, 100g, 250g, 500g per pack</div>
@@ -81,7 +81,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={i} className="Home-sp"/>
+    <img src={i} className="Home-sp" alt="Absorbent Cotton Orthopaedic Paddings, BP/HQ"/>
     <div className="Home-s">
         <div>Absorbent Cotton Orthopaedic Paddings, BP/HQ</div>
         <div>100% cotton, or 50% viscose+50% polyester, or 100% viscose, size: 5cm/7.5cm/10cm/15cm x 2.7m/3m/4.5m</div>
@@ -89,7 +89,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={j} className="Home-sp"/>
+    <img src={j} className="Home-sp" alt="Absorbent Cotton Pads"/>
     <div className="Home-s">
         <div>Absorbent Cotton Pads</div>
         <div>in shapes of quadrate, circle, oval, etc., various sizes</div>
@@ -97,10 +97,10 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={k} className="Home-sp"/>
-    <img src={l} className="Home-sp"/>
-    <img src={m} className="Home-sp"/>
-    <img src={n} className="Home-sp"/>
+    <img src={k} className="Home-sp" alt="Absorbent Cotton Buds"/>
+    <img src={l} className="Home-sp" alt="Absorbent Cotton Buds"/>
+    <img src={m} className="Home-sp" alt="Absorbent Cotton Buds"/>
+    <img src={n} className="Home-sp" alt="Absorbent Cotton Buds"/>
     <div className="Home-s">
         <div>Absorbent Cotton Buds</div>
         <div>with wooden applicator or with plastic applicator, various sizes</div>

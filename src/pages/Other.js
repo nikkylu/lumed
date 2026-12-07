@@ -7,7 +7,7 @@ const Other = () => {
 <div className="Home">
     <div>Other Products</div>
    <div className="Home-con">
-    <img src={t} className="Home-sp"/>
+    <img src={t} className="Home-sp" alt="Pseudo-Ginseng Drink"/>
     <div className="Home-s">
         <div>Pseudo-Ginseng Drink</div>
         <p>15ml/bottle, 100% natural(without any preservatives), cold-extracted(high-tech to keep the active constituents)from fresh complete pseudo-ginseng plant (the flowers,leaves,stems and roots)
@@ -18,7 +18,7 @@ and ginsenoside Rg1, 80mg/100ml.</p>
 </div>
 
 <div className="Home-con">
-    <img src={p} className="Home-sp"/>
+    <img src={p} className="Home-sp" alt="Lysozame Buccal Sweets"/>
     <div className="Home-s">
         <div>Lysozame Buccal Sweets</div>
         <p>This tablet sweet contains the main component lysozame 0.8g each, with various tastes for option</p>

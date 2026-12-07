@@ -16,14 +16,14 @@ const Sphy = () => {
 <div className="Home">
     <div>Sphygmomanometer Stethoscope, Tourniquet Tougue Depressor, ID-Band</div>
     <div className="Home-con">
-    <img src={image1} className="Home-sp"/>
+    <img src={image1} className="Home-sp" alt="Aneroid Sphygmomanometer, CE"/>
     <div className="Home-s">
         <div>Aneroid Sphygmomanometer, CE</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image2} className="Home-sp"/>
+    <img src={image2} className="Home-sp" alt="Stethoscope, CE"/>
     <div className="Home-s">
         <div>Stethoscope, CE</div>
         <div>single head / dual head</div>
@@ -31,16 +31,16 @@ const Sphy = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image3} className="Home-sp"/>
-    <img src={image4} className="Home-sp"/>
-    <img src={image5} className="Home-sp"/>
+    <img src={image3} className="Home-sp" alt="Tourniquet, various types and sizes"/>
+    <img src={image4} className="Home-sp" alt="Tourniquet, various types and sizes"/>
+    <img src={image5} className="Home-sp" alt="Tourniquet, various types and sizes"/>
     <div className="Home-s">
         <div>Tourniquet, various types and sizes</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image6} className="Home-sp"/>
+    <img src={image6} className="Home-sp" alt="Wooden Tongue Depressor, sterile or non-sterile"/>
     <div className="Home-s">
         <div>Wooden Tongue Depressor, sterile or non-sterile</div>
         <div>size: adult 150 x 20mm, 150 x 18mm; child 140 x 14mm</div>
@@ -48,9 +48,9 @@ const Sphy = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image7} className="Home-sp"/>
-    <img src={image8} className="Home-sp"/>
-    <img src={image9} className="Home-sp"/>
+    <img src={image7} className="Home-sp" alt="Wood Cervical Scrapers, sterile or non-sterile"/>
+    <img src={image8} className="Home-sp" alt="Wood Cervical Scrapers, sterile or non-sterile"/>
+    <img src={image9} className="Home-sp" alt="Wood Cervical Scrapers, sterile or non-sterile"/>
     <div className="Home-s">
         <div>Wood Cervical Scrapers, sterile or non-sterile</div>
         <div>size: 17.5 cm x 7 inches length</div>
@@ -58,7 +58,7 @@ const Sphy = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image10} className="Home-sp"/>
+    <img src={image10} className="Home-sp" alt="ID-Band, various types and sizes"/>
     <div className="Home-s">
         <div>ID-Band, various types and sizes</div>
     </div>

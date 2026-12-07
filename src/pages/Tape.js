@@ -10,7 +10,7 @@ const Tape = () => {
     <div className="Home">
         <div>Adhesive Tapes</div>
             <div className="Home-con">
-    <img src={a} className="Home-sp"/>
+    <img src={a} className="Home-sp" alt="Zinc Oxide Adhesive Plaster, BP/HQ, CE"/>
     <div className="Home-s">
         <div>Zinc Oxide Adhesive Plaster, BP/HQ, CE</div>
         <div>water-impermeable/permeable, white or skin coloured tapes coated with zinc oxide adhesive plaster (with rubber) or coated with zinc oxide hot melt plaster or acrylic acid adhesive plaster, rolled on plastic spool with/without plastic cover(sleeve), or the tapes with zig-zag cut edges rolled on a plastic core.</div>
@@ -19,7 +19,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={b} className="Home-sp"/>
+    <img src={b} className="Home-sp" alt="Zinc Oxide Perforated Plaster, BP/HQ, CE"/>
     <div className="Home-s">
         <div>Zinc Oxide Perforated Plaster, BP/HQ, CE</div>
         <div>white / skin coloured perforated tapes coated with zinc oxide hot melt plaster rolled on backing paper.</div>
@@ -28,7 +28,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={c} className="Home-sp"/>
+    <img src={c} className="Home-sp" alt="Silk Adhesive Plaster, BP/HQ, CE"/>
     <div className="Home-s">
         <div>Silk Adhesive Plaster, BP/HQ, CE</div>
         <div>white colour tape coated with acrylic acid adhesive rolled on plastic core.</div>
@@ -37,7 +37,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={d} className="Home-sp"/>
+    <img src={d} className="Home-sp" alt="PE Adhesive Tape, BP/HQ, CE"/>
     <div className="Home-s">
         <div>PE Adhesive Tape, BP/HQ, CE</div>
         <div>transparent tape, micro-perforated, coated with hot melt adhesive plaster or acrylic acid adhesive plaster, rolled on a plastic core.</div>
@@ -46,7 +46,7 @@ const Tape = () => {
 </div>
 
 <div className="Home-con">
-    <img src={e} className="Home-sp"/>
+    <img src={e} className="Home-sp" alt="Non-Woven Adhesive Tape, BP/HQ,CE"/>
     <div className="Home-s">
         <div>Non-Woven Adhesive Tape, BP/HQ,CE</div>
         <div>non-woven tape coated with hot melt adhesive plaster or acrylic acid adhesive plaster, rolled on a plastic core.</div>
@@ -55,7 +55,7 @@ const Tape = () => {
 </div>
 
     <div className="Home-con">
-        <img src={f} className="Home-sp"/>
+        <img src={f} className="Home-sp" alt="Silicone Adhesive Tape, BP/HQ, CE"/>
         <div className="Home-s">
             <div>Silicone Adhesive Tape, BP/HQ, CE</div>
             <div>transparent PU tape coated with silicone gel, rolled on a plastic spool.</div>

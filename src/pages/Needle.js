@@ -28,7 +28,7 @@ const Needle = () => {
     </div>
     </div>
     <div className="Home-con">
-    <img src={image1} className="Home-sp"/>
+    <img src={image1} className="Home-sp" alt="Single-Use Syringes, sterile, ISO 7886, CE"/>
     <div className="Home-s">
         <div>Single-Use Syringes, sterile, ISO 7886, CE</div>
         <p>2-part: 1ml, 2ml, 5ml, 10ml, 20ml, 50ml</p>
@@ -41,7 +41,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image2} className="Home-sp"/>
+    <img src={image2} className="Home-sp" alt="Single-Use Insulin Syringes, sterile, ISO 8537, CE"/>
     <div className="Home-s">
         <div>Single-Use Insulin Syringes, sterile, ISO 8537, CE</div>
         <p>0.3ml, 0.5ml, 1ml, U-100 or U-40, with integrated needle</p>
@@ -50,7 +50,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image3} className="Home-sp"/>
+    <img src={image3} className="Home-sp" alt="Single-Use Insulin Pen, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Insulin Pen, sterile, CE</div>
         <p>(for the insulin pen needles, pls refer to our below last item for needles)</p>
@@ -58,7 +58,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image4} className="Home-sp"/>
+    <img src={image4} className="Home-sp" alt="Single-Use Tuberculin Syringes, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Tuberculin Syringes, sterile, CE</div>
         <p>1ml, with mounted needle</p>
@@ -66,7 +66,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image5} className="Home-sp"/>
+    <img src={image5} className="Home-sp" alt="Single-Use Oral/Enteral Feeding Syringes, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Oral/Enteral Feeding Syringes, sterile, CE</div>
         <p>joint tip as per ISO80369-3,2016</p>
@@ -75,7 +75,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image6} className="Home-sp"/>
+    <img src={image6} className="Home-sp" alt="Single-Use Oral Feeding Syringes for Medicines, sterile, BS 3221-7: 1995, CE"/>
     <div className="Home-s">
         <div>Single-Use Oral Feeding Syringes for Medicines, sterile, BS 3221-7: 1995, CE</div>
         <p>Various sizes</p>
@@ -83,7 +83,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image7} className="Home-sp"/>
+    <img src={image7} className="Home-sp" alt="Single-Use Syringes with Safety Needles, sterile, ISO 7886, CE"/>
     <div className="Home-s">
         <div>Single-Use Syringes with Safety Needles, sterile, ISO 7886, CE</div>
         <p>luer / luer lock</p>
@@ -92,7 +92,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image8} className="Home-sp"/>
+    <img src={image8} className="Home-sp" alt="Disposable Safety Syringes, sterile, ISO 7886, CE"/>
     <div className="Home-s">
         <div>Disposable Safety Syringes, sterile, ISO 7886, CE</div>
         <p>luer lock</p>
@@ -101,7 +101,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image9} className="Home-sp"/>
+    <img src={image9} className="Home-sp" alt="Single-Use Auto-destructive Syringes, sterile, ISO 7886, CE"/>
     <div className="Home-s">
         <div>Single-Use Auto-destructive Syringes, sterile, ISO 7886, CE</div>
         <p>1ml, 3ml, 5ml, 10ml, 20ml</p>
@@ -122,7 +122,7 @@ const Needle = () => {
     </div>
 </div>
 <div className="Home-con">
-    <img src={image10} className="Home-sp"/>
+    <img src={image10} className="Home-sp" alt="Single-Use Needles, sterile, ISO 7864, CE"/>
     <div className="Home-s">
         <div>Single-Use Needles, sterile, ISO 7864, CE</div>
         <p>16G, 18G-27G, 28G-30G</p>
@@ -130,7 +130,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image11} className="Home-sp"/>
+    <img src={image11} className="Home-sp" alt="Single-Use Safety Needles, sterile, ISO 7864, CE"/>
     <div className="Home-s">
         <div>Single-Use Safety Needles, sterile, ISO 7864, CE</div>
         <p>18G-27G</p>
@@ -138,7 +138,7 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image12} className="Home-sp"/>
+    <img src={image12} className="Home-sp" alt="Single-Use Needles with Filter, sterile, ISO 7864, CE"/>
     <div className="Home-s">
         <div>Single-Use Needles with Filter, sterile, ISO 7864, CE</div>
         <p>18G-27G</p>
@@ -146,28 +146,28 @@ const Needle = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image13} className="Home-sp"/>
+    <img src={image13} className="Home-sp" alt="Single-Use Dental Needles, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Dental Needles, sterile, CE</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image14} className="Home-sp"/>
+    <img src={image14} className="Home-sp" alt="Single-Use Epidural Needles, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Epidural Needles, sterile, CE</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image15} className="Home-sp"/>
+    <img src={image15} className="Home-sp" alt="Single-Use Spinal Needles, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Spinal Needles, sterile, CE</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image16} className="Home-sp"/>
+    <img src={image16} className="Home-sp" alt="Single-Use Insulin Pen Needle, sterile, CE"/>
     <div className="Home-s">
         <div>Single-Use Insulin Pen Needle, sterile, CE</div>
     </div>

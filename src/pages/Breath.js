@@ -10,14 +10,14 @@ const Breath = () => {
 <div className="Home">
     <div>Breathing Circuits & Masks, Endo-Tube, TT-Tube, Suction Tube</div>
     <div className="Home-con">
-    <img src={image1} className="Home-sp"/>
+    <img src={image1} className="Home-sp" alt="Breathing Kit, Breathing Anaesthesia Kit"/>
     <div className="Home-s">
         <div>Breathing Kit, Breathing Anaesthesia Kit</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image2} className="Home-sp"/>
+    <img src={image2} className="Home-sp" alt="Breathing Mask"/>
     <div className="Home-s">
         <div>Breathing Mask</div>
         <div>Breathing Anaesthesia Mask</div>
@@ -25,21 +25,21 @@ const Breath = () => {
 </div>
 
 <div className="Home-con">
-    <img src={image3} className="Home-sp"/>
+    <img src={image3} className="Home-sp" alt="Endotracheal Tubes, sterile, CE"/>
     <div className="Home-s">
         <div>Endotracheal Tubes, sterile, CE</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image4} className="Home-sp"/>
+    <img src={image4} className="Home-sp" alt="Tracheotomy Tubes, sterile, CE, various sizes"/>
     <div className="Home-s">
         <div>Tracheotomy Tubes, sterile, CE, various sizes</div>
     </div>
 </div>
 
 <div className="Home-con">
-    <img src={image5} className="Home-sp"/>
+    <img src={image5} className="Home-sp" alt="Suction Tubes"/>
     <div className="Home-s">
         <div>Suction Tubes</div>
     </div>
