@@ -1,0 +1,1306 @@
+[
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Latex Surgical Gloves, sterile, EN 455 / ASTM 3577",
+  "specs": [
+   "premium quality, CE",
+   "powder free or pre-powdered, anatomic shaped",
+   "rough surface, usual or dry type",
+   "size: 6, 6 1/2, 7, 7 1/2, 8, 8 1/2, 9"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Latex Condoms, ISO 4074:2015, CE",
+  "specs": [
+   "smooth surface / ribbed surface",
+   "/ dotted surface with or without scent",
+   "size: 49 +/-2mm, 53+/-2mm, 55+/-2mm"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Foley Balloon Catheter, sterile, CE",
+  "specs": [
+   "Latex (or silicone), but silicone coated, various sizes"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Plaster Of Pairs Bandage, BP, premium quality, CE",
+  "specs": [
+   "Size: 5cm / 7.5cm / 10cm /12.5cm / 15cm / 20cm x 2.7m / 3m / 4.5m"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Mercury-Free Oval Thermometers, ISO12470-1, premium quality",
+  "specs": [
+   "big type, C-scale or C & F – scale"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Disposable Wound Dressings, sterile, CE",
+  "specs": [
+   "various sizes, non-woven or transparent film, with wound pad"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Disposable Safety Syringes, sterile, CE, various sizes",
+  "specs": []
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Disposable Needles, sterile, ISO 7864, CE",
+  "specs": [
+   "usual / safety type, with or without filter, various sizes"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Scalp Vein Set, sterile, ISO 8536/4, CE",
+  "specs": [
+   "usual / safety type, various sizes"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Single-Use Insulin Syringes, sterile, ISO 8537, CE",
+  "specs": [
+   "0.3ml, 0.5ml, 1ml, U-100 or U-40, with integrated needle",
+   "1ml, U-100 or U-40, with mounted needle"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Disposable Syringe, sterile, ISO 7886, CE",
+  "specs": [
+   "1ml, luer-lock"
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Endotracheal Tubes, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Tracheotomy Tube, sterile, CE, various sizes",
+  "specs": []
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Various Device Kits",
+  "specs": [
+   "Please refer to this section for details."
+  ]
+ },
+ {
+  "route": "/Premium",
+  "section": null,
+  "name": "Various Device & Dressing Kits.",
+  "specs": [
+   "Please refer to this section for details."
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Syringes, sterile, ISO 7886, CE",
+  "specs": [
+   "2-part: 1ml, 2ml, 5ml, 10ml, 20ml, 50ml",
+   "3-part: 0.5ml, 1ml, 2ml, 3ml, 5ml, 10ml, 20ml, 30ml, 50ml, 60ml, 100ml, 150ml",
+   "luer / luer lock, or catheter tip",
+   "without needle",
+   "with bypacked needle",
+   "with mounted needle"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Insulin Syringes, sterile, ISO 8537, CE",
+  "specs": [
+   "0.3ml, 0.5ml, 1ml, U-100 or U-40, with integrated needle",
+   "or 1ml, U-100 or U-40, luer connector with mounted or bypacked needle"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Insulin Pen, sterile, CE",
+  "specs": [
+   "(for the insulin pen needles, pls refer to our below last item for needles)"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Tuberculin Syringes, sterile, CE",
+  "specs": [
+   "1ml, with mounted needle"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Oral/Enteral Feeding Syringes, sterile, CE",
+  "specs": [
+   "joint tip as per ISO80369-3,2016",
+   "1ml, 2.5/3ml, 5ml, 10ml, 20ml, 50ml"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Oral Feeding Syringes for Medicines, sterile, BS 3221-7: 1995, CE",
+  "specs": [
+   "Various sizes"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Syringes with Safety Needles, sterile, ISO 7886, CE",
+  "specs": [
+   "luer / luer lock",
+   "1ml, 2ml, 5ml, 10ml, 20ml"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Disposable Safety Syringes, sterile, ISO 7886, CE",
+  "specs": [
+   "luer lock",
+   "1ml, 2ml, 3ml, 5ml, 10ml, 20ml"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Single-Use Auto-destructive Syringes, sterile, ISO 7886, CE",
+  "specs": [
+   "1ml, 3ml, 5ml, 10ml, 20ml"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Syringes",
+  "name": "Amber Syringes, sterile, ISO 7886, CE",
+  "specs": [
+   "Amber syringes for light sensitive medications",
+   "luer / luer lock, various sizes"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Needles, sterile, ISO 7864, CE",
+  "specs": [
+   "16G, 18G-27G, 28G-30G"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Safety Needles, sterile, ISO 7864, CE",
+  "specs": [
+   "18G-27G"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Needles with Filter, sterile, ISO 7864, CE",
+  "specs": [
+   "18G-27G"
+  ]
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Dental Needles, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Epidural Needles, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Spinal Needles, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Needle",
+  "section": "Needles",
+  "name": "Single-Use Insulin Pen Needle, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "Disposable Infusion Set, sterile, ISO 8536/4, CE",
+  "specs": [
+   "for use with gravity, latex-free, with or without DEHP",
+   "various types."
+  ]
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "Disposable Infusion Set, sterile, ISO 8536/8",
+  "specs": [
+   "for use with infusion pumps, latex-free, with",
+   "or without DEHP, various types."
+  ]
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "Disposable Burette Infusion set, sterile, ISO 8536-5:2004, CE",
+  "specs": []
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "Disposable Scalp Vein Set, sterile, ISO 8536/4, CE",
+  "specs": [
+   "usual or safety type, 18G-27G, luer or luer lock"
+  ]
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "I.V.Cannula, sterile, ISO 7864, ISO 10555-5, CE",
+  "specs": [
+   "14G-24G",
+   "with or without injection port, with or without wing"
+  ]
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "Fixation Dressing for I.V.Cannula, sterile, CE",
+  "specs": [
+   "Size: 6cm x 8cm, non-woven or transparent film",
+   "with wound pad"
+  ]
+ },
+ {
+  "route": "/Infusion",
+  "section": null,
+  "name": "3-Way Stopcock, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Blood Lancets, sterile, CE",
+  "specs": [
+   "stainless steel tip, with stainless steel handle or plastic handle, usual or safety type"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Blood Collection Needle, pen type, sterile, CE",
+  "specs": [
+   "Blood Collection Needle, sterile, CE",
+   "usual or safety type, with or without wing, various sizes"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Disposable Fistula Needles, sterile, CE",
+  "specs": [
+   "usual or safety type"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Blood Specimen Collection Tubes",
+  "specs": [
+   "various sizes and types"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Blood Collection Bags, sterile, ISO 3826, USP 23",
+  "specs": [
+   "various sizes"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Blood Absorbent Sponges",
+  "specs": []
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Collection",
+  "name": "Blood Glucose Meter, CE",
+  "specs": [
+   "various models available"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Transfusion",
+  "name": "Blood Transfusion Set, sterile, ISO1135-4, CE",
+  "specs": [
+   "various types"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Transfusion",
+  "name": "Blood Transfusion Set, sterile, ISO1135-4, CE",
+  "specs": [
+   "with Double Chamber"
+  ]
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Transfusion",
+  "name": "Blood Pressure Transducers & Accessories",
+  "specs": []
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Transfusion",
+  "name": "Blood Pressure Infuser, various sizes",
+  "specs": []
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Filtering",
+  "name": "Disposable Haemodialysers, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Blood",
+  "section": "Blood Filtering",
+  "name": "Disposable Blood Lines (Tubes), sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Drainage Bag, sterile, CE",
+  "specs": [
+   "2000ml, 3000ml"
+  ]
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Wound Drainage Reservoir, sterile, CE",
+  "specs": [
+   "200ml, 400ml, 800ml"
+  ]
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Urine Bag, Paediatric, sterile, CE",
+  "specs": [
+   "100ml, 200ml, 300ml, 400ml, with or without non-return valve"
+  ]
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Urine Bag, sterile/non-sterile, ISO 8669:1996, CE",
+  "specs": [
+   "500ml, 750ml, 1000ml, 1500ml, 2000ml, with non-return valve"
+  ]
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Urostomy Pouch, sterile, CE",
+  "specs": [
+   "one-piece or two-piece type, various sizes"
+  ]
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Foley Balloon Catheter, sterile, CE",
+  "specs": [
+   "Latex (or silicone), but silicone coated, various sizes"
+  ]
+ },
+ {
+  "route": "/Drain",
+  "section": null,
+  "name": "Irrigation Set, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Thermo",
+  "section": null,
+  "name": "Mercury-Free Oval Thermometers, ISO12470-1",
+  "specs": [
+   "Big type, C-scale or C&F-scale, premium quality"
+  ]
+ },
+ {
+  "route": "/Thermo",
+  "section": null,
+  "name": "Digital Ear Thermometer, DIN EN 12470-3, CE",
+  "specs": [
+   "C-scale or C&F-scale"
+  ]
+ },
+ {
+  "route": "/Thermo",
+  "section": null,
+  "name": "Digital Forehead Thermometer, CE",
+  "specs": [
+   "C-scale or C & F – scale"
+  ]
+ },
+ {
+  "route": "/Thermo",
+  "section": null,
+  "name": "Digital Thermometers, DIN EN 12470-3, CE",
+  "specs": [
+   "C-scale or C&F – scale, water-resistant or non-water resistant, hard probe or flexible probe, various types."
+  ]
+ },
+ {
+  "route": "/Sphy",
+  "section": null,
+  "name": "Aneroid Sphygmomanometer, CE",
+  "specs": []
+ },
+ {
+  "route": "/Sphy",
+  "section": null,
+  "name": "Stethoscope, CE",
+  "specs": [
+   "single head / dual head"
+  ]
+ },
+ {
+  "route": "/Sphy",
+  "section": null,
+  "name": "Tourniquet, various types and sizes",
+  "specs": []
+ },
+ {
+  "route": "/Sphy",
+  "section": null,
+  "name": "Wooden Tongue Depressor, sterile or non-sterile",
+  "specs": [
+   "size: adult 150 x 20mm, 150 x 18mm; child 140 x 14mm"
+  ]
+ },
+ {
+  "route": "/Sphy",
+  "section": null,
+  "name": "Wood Cervical Scrapers, sterile or non-sterile",
+  "specs": [
+   "size: 17.5 cm x 7 inches length"
+  ]
+ },
+ {
+  "route": "/Sphy",
+  "section": null,
+  "name": "ID-Band, various types and sizes",
+  "specs": []
+ },
+ {
+  "route": "/Glove",
+  "section": null,
+  "name": "Latex Surgical Gloves, sterile, EN 455 / ASTM 3577",
+  "specs": [
+   "premium quality, CE",
+   "powder free (or pre-powdered), inner side coated",
+   "anatomic shaped, rough surface, usual or dry type",
+   "size: 6, 6 1/2, 7, 7 1/2, 8, 8 1/2, 9"
+  ]
+ },
+ {
+  "route": "/Glove",
+  "section": null,
+  "name": "Nitrile Surgical Gloves, sterile, CE",
+  "specs": [
+   "size: 6, 6 1/2, 7, 7 1/2, 8, 8 1/2, 9"
+  ]
+ },
+ {
+  "route": "/Glove",
+  "section": null,
+  "name": "Latex Condoms, ISO 4074:2015, CE",
+  "specs": [
+   "smooth surface / ribbed surface / dotted surface",
+   "with or without scent",
+   "size: 49 +/-2mm, 53+/-2mm, 55+/-2mm",
+   "various types of packs"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Disposable Surgical Blades",
+  "specs": [
+   "sterile, ISO 7740, CE",
+   "type: carbon steel / stainless steel blades, various sizes"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Disposable Surgical Scalpels",
+  "specs": [
+   "sterile, ISO 7740, CE",
+   "usual or safety type, carbon steel / stainless steel blades",
+   "with plastic handle and cap, various sizes"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Surgical Scissors",
+  "specs": [
+   "stainless steel, various sizes"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Surgical Forceps",
+  "specs": [
+   "stainless steel, various sizes"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Handles for Surgical Blades",
+  "specs": [
+   "ISO 7740, CE",
+   "stainless steel, size 3 or size 4"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Disposable Skin Stapler",
+  "specs": [
+   "sterile, CE",
+   "ABS handle, with disposable stainless-steel staples"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Disposable Skin Stapler Remover",
+  "specs": [
+   "stainless steel, with ABS handle"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Disposable Cord Clamp",
+  "specs": [
+   "sterile"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Surgical Blades, Saclpels, and Sutures",
+  "name": "Surgical Sutures",
+  "specs": [
+   "sterile, USP/BP, CE",
+   "usual quality or premium quality",
+   "various absorbable or non-absorbable sutures, with or without needles"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Alcohol Prep Swabs",
+  "specs": [
+   "CE",
+   "non-woven pads saturated with 70% isopropyl alcohol, various sizes"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Alcohol Wipes",
+  "specs": [
+   "in barrel",
+   "commercial grade disinfectant, saturated with 70% isopropyl alcohol"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Povidone-lodine Prep Pad",
+  "specs": [
+   "CE",
+   "non-woven pads saturated with povidone-lodine, various sizes"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Povidone-lodine Paint(solution)",
+  "specs": []
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Alcohol Swabsticks",
+  "specs": [
+   "absorbent cotton buds, saturated with 70% isopropyl alcohol",
+   "with wooden or plastic applicator"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Povidone-lodine Swabsticks",
+  "specs": [
+   "absorbent cotton buds, saturated with povidone-lodine",
+   "with wooden or plastic applicator"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Cleaning Swab",
+  "specs": [
+   "absorbent cotton pad, saturated with 2% chlorhexidine and 75% isopropyl alcohol",
+   "for cleaning and sterilization in hands, skin, medical devices, needle-less infusion connector"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Protective Wipe",
+  "specs": [
+   "isopropyl alcohol, butyl ester of PVM/MA copolymer, acetyl tribtyl citrate",
+   "for applying on skin to appear the blood vessel on the skin for infusion or transfusion"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Adhesive Tape Remover Pad",
+  "specs": [
+   "non-woven pads, saturated with mineral oil, fragrance, PEG98(lanolin)"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Cleansing Towelette",
+  "specs": [
+   "non-woven pads, saturated with 70% isopropyl alcohol"
+  ]
+ },
+ {
+  "route": "/Blade",
+  "section": "Sterilization Swabs",
+  "name": "Nailpolish Remover Wipe",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Epidural Anaesthesia Kit",
+  "specs": [
+   "sterile, ISO7886-1993, CE"
+  ]
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Epidural & Spinal Anaesthesia Kit",
+  "specs": [
+   "sterile, CE"
+  ]
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Central Venous Catheter Kit",
+  "specs": [
+   "sterile, CE"
+  ]
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Drainage Catheters and Accessories",
+  "specs": [
+   "(Disposable Pleural Catheter Kit), sterile, CE"
+  ]
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Blood Lines(Tubes)",
+  "specs": [
+   "sterile, CE"
+  ]
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Y Introducer Needles",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Abdomen Drainage Catheter",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Breathing Circuits (or Anaesthesia Circuits)",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Nasal Oxygen Tubes",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Haemodialysers",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Guidewires",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Disposable Dilatros",
+  "specs": []
+ },
+ {
+  "route": "/Device",
+  "section": null,
+  "name": "Arterial Catheter",
+  "specs": [
+   "Introducer Sheath Kit",
+   "Hemodialyzer"
+  ]
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Surgical Drapes & Draping Kits, sterile, CE",
+  "specs": [
+   "Single-use SMS / non-woven drapes — fenestrated, plain, and adhesive",
+   "Procedure-specific draping kits across all major surgical disciplines",
+   "Various surgery kits on request"
+  ]
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Spontaneous Labor Kit (Natural Baby Birth Kit)",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Cesarean Section Surgery Kit (Baby Birth by Surgery Kit)",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Dental surgery Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "General Surgery Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Urology Surgery Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Cerebral/Brain Surgery Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Orthopedic Surgery Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Ophthalmology Surgery Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dressing",
+  "section": null,
+  "name": "Interventional Radiology Kit",
+  "specs": []
+ },
+ {
+  "route": "/Dental",
+  "section": null,
+  "name": "Single-Use Dental Needles, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Dental",
+  "section": null,
+  "name": "Dental Implant Kit",
+  "specs": []
+ },
+ {
+  "route": "/Breath",
+  "section": null,
+  "name": "Breathing Kit, Breathing Anaesthesia Kit",
+  "specs": []
+ },
+ {
+  "route": "/Breath",
+  "section": null,
+  "name": "Breathing Mask",
+  "specs": [
+   "Breathing Anaesthesia Mask"
+  ]
+ },
+ {
+  "route": "/Breath",
+  "section": null,
+  "name": "Endotracheal Tubes, sterile, CE",
+  "specs": []
+ },
+ {
+  "route": "/Breath",
+  "section": null,
+  "name": "Tracheotomy Tubes, sterile, CE, various sizes",
+  "specs": []
+ },
+ {
+  "route": "/Breath",
+  "section": null,
+  "name": "Suction Tubes",
+  "specs": []
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Cotton Absorbent Gauze, BP/USP/HQ, CE",
+  "specs": [
+   "40’s x 40’s, 12x8 / 15x10 / 18x14(13 threads/cm2) / 25x17(17 threads/cm2) mesh, etc.",
+   "in rolls of 36” x 50yds/100yds/100m, 4-ply; or in jumbo rolls of 120cm x 2000m, 1-ply, or in zigzag folded of 80cm x 100m, etc."
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Cotton Absorbent Gauze Swabs/Sponges, BP/USP/HQ, CE",
+  "specs": [
+   "non-sterile/sterile, white/green, with/without x-ray detectable threads, various sizes"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Absorbent Cotton Balls, BP/USP/HQ, CE",
+  "specs": [
+   "non-sterile/sterile, white, with/without x-ray detectable threads, various sizes"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Laparatomy Sponges, BP/USP/HQ, CE",
+  "specs": [
+   "prewashed / non-prewashed, white, non-sterile/sterile, with/without x-ray detectable tapes/threads, with/without cotton loops, various sizes"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Absorbent Gauze Bandages, BP/USP/HQ, CE",
+  "specs": [
+   "white open wow or self-edged, various sizes"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Absorbent Cotton Wool, BP/HQ, CE",
+  "specs": [
+   "in rolls of 100g, 250g, 500g, 1000g"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Zigzag Absorbent Cotton Wool, BP/HQ",
+  "specs": [
+   "50g, 100g, 250g, 500g per pack"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Absorbent Cotton Orthopaedic Paddings, BP/HQ",
+  "specs": [
+   "100% cotton, or 50% viscose+50% polyester, or 100% viscose, size: 5cm/7.5cm/10cm/15cm x 2.7m/3m/4.5m"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Absorbent Cotton Pads",
+  "specs": [
+   "in shapes of quadrate, circle, oval, etc., various sizes"
+  ]
+ },
+ {
+  "route": "/Gauze",
+  "section": null,
+  "name": "Absorbent Cotton Buds",
+  "specs": [
+   "with wooden applicator or with plastic applicator, various sizes"
+  ]
+ },
+ {
+  "route": "/Paris",
+  "section": null,
+  "name": "Plaster of Paris Bandage, BP/HQ, CE",
+  "specs": [
+   "Usual quality / medium quality / premium quality. Size: 5cm/7.5cm/10cm/12.5cm/15cm/20cm x 2.7m/3m/4.5m."
+  ]
+ },
+ {
+  "route": "/Paris",
+  "section": null,
+  "name": "Synthetic Casting Bandage, BP/HQ, CE",
+  "specs": [
+   "Size: 5cm/7.5cm/10cm/15cm x 3.6m."
+  ]
+ },
+ {
+  "route": "/Paris",
+  "section": null,
+  "name": "Elastic Tubular Bandage, BP/HQ, CE",
+  "specs": [
+   "Cotton + spandex, or 100% cotton, non-bleached, various sizes. Good for use as paddings for POP bandages or Synthetic Casting Bandages."
+  ]
+ },
+ {
+  "route": "/Paris",
+  "section": null,
+  "name": "Orthopaedic Padding, BP/HQ, CE",
+  "specs": [
+   "100% cotton, or 50% viscose+50% polyester, or 100% viscose. Size: 5cm/7.5cm/10cm/15cm x 2.7m/3m/4.5m."
+  ]
+ },
+ {
+  "route": "/Band",
+  "section": null,
+  "name": "Self-adhesive Elastic Bandage, BP/HQ, CE",
+  "specs": [
+   "pure cotton or non-woven fabrics and natural rubber, various sizes.",
+   "good for use of medical fixation and bandaging, emergency rescue in accident and war, protection in various trainings, competitions and sports, field operation, occupational safety protection, self-protection and rescue in family health, animal medical bandaging and protection of animals in sports, etc."
+  ]
+ },
+ {
+  "route": "/Band",
+  "section": null,
+  "name": "Elastic Crepe Bandage, BP/HQ, CE",
+  "specs": [
+   "cotton+polyester, or 100% cotton, non-bleached, weight 75g/sqm or 90g/sqm, with/without aluminum clips or elastic clips.",
+   "sizes: 5cm/7.5cm/10cm/15cm x 4.5m/5m",
+   "good for use as the supporting bandage for strains and sprains, fix with hot or cold compress, as an external fixation dressing to assist the healing of the wound, or in pet injuries, etc."
+  ]
+ },
+ {
+  "route": "/Band",
+  "section": null,
+  "name": "Elastic Plain Bandage, BP/HQ, CE",
+  "specs": [
+   "cotton+polyester, or 100% cotton, non-bleached, with/without aluminum clips or elastic clips.",
+   "sizes: 5cm/7.5cm/10cm/15cm x 4.5m/5m",
+   "good for use of surgical dressing care, all parts of the body external bandaging, field training, trauma first aid, etc."
+  ]
+ },
+ {
+  "route": "/Band",
+  "section": null,
+  "name": "Elastic Conforming Bandage (Elastic PBT Bandage), BP/HQ, CE",
+  "specs": [
+   "polyester and cotton, plain, white",
+   "sizes: 5cm/7.5cm/10cm/15cm x 4.5m/5m",
+   "good for use of surgical dressing care, all parts of the body external bandaging, field training, trauma first aid, etc."
+  ]
+ },
+ {
+  "route": "/Band",
+  "section": null,
+  "name": "Elastic Tubular Bandage, BP/HQ, CE",
+  "specs": [
+   "cotton + spandex, or 100% cotton, non-bleached, various sizes",
+   "good for use as paddings for POP bandages or Synthetic Casting Bandages."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Transparent Film Dressing, various sizes",
+  "specs": [
+   "Transparent type, PU film, coated with acrylic acid adhesive plaster. Green-squares shape, or other shapes, various sizes. Good for protecting the skin which is easy for bruising or external infection, and fixation on catheter or on venous cannula."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Paper frame type, good for fixation on catheter or on venous cannula.",
+  "specs": []
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "High-permeable grid-coating type, good for use of the peripheral venous catheter, CVC subclavian vein catheter, epidural catheter or other catheter fixation.",
+  "specs": []
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Transparent Island Dressing, various sizes",
+  "specs": [
+   "PU film, coated with acrylic acid adhesive, with a pure cotton fiber absorbent pad core in the middle. Good for use of dressing and fixation of various wounds (sterile care for post-operative wound, wounds of acute and chronic injury, wounds of small cutting injury and abrasions, etc.)."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "PU Film Dressing Roll, various sizes",
+  "specs": [
+   "Transparent PU film, coated with pressure-sensitive adhesive plaster, such as medical acrylic pressure-sensitive adhesive or medical heat-sensitive adhesive. Good for use of wound dressing, patch, infant navel plaster, indwelling needle plaster, and catheter fixing plasters."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Non-Woven Dressing Roll, various sizes",
+  "specs": [
+   "Non-woven fabric, coated with medical pressure sensitive adhesive, released paper has straight/S curve cutting. Good for use of band-aid plaster, wound dressing, patch, infant navel plaster, indwelling needle plaster, and catheter fixing plasters."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Silicone Adhesive Tape, various sizes",
+  "specs": [
+   "Transparent, PU tape coated with silicone gel, rolled on a plastic spool. Size: 1.9cm/2.5cm/5cm x 1.5m/5m. Good for use on patients where the skin condition is poor, sensitive, fragile, or need to replace the dressing in the same skin place. Applicable to various in-dwelling catheters, electrodes, or other external fixation. Cannot be used with oxidant, such as hypochlorite solution and hydrogen peroxide solution."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Catheter Stabilization Dressing, various sizes",
+  "specs": [
+   "Non-woven fabric, coated with acrylic acid adhesive, PE foam, released paper. Good for use to fix drainage tubes of various locations and other CVC, PICC type catheters. Attention: Dressings stick parts should be flat with no scar folds, local skin should be cleaned before using dressing."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Non-Woven Fixation Dressing for I.V. Cannula, sizes: 6cmx8cm",
+  "specs": [
+   "Non-woven fabric, coated with special acrylic acid adhesive. Good for use to fix I.V. Cannula or other tubing, cover and protect abrasions, cuts, minor burns, blisters and post-surgical incisions."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Transparent Film Fixation Dressing for I.V. Catheter, size: 6cmx8cm",
+  "specs": [
+   "Transparent, PU film, coated with special acrylic acid adhesive. Good for use to cover and protect abrasions, cuts, minor burns, blisters, secure I.V. Catheters or other tubing and post-surgical incisions."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "First Aid Wound Strip, various sizes",
+  "specs": [
+   "PE/cotton/elastic/non-woven fabric, with an absorbent pad in the middle. Good for use in the emergency medical supplies in hospitals, clinics, and households."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Silicone Border/Non-Border Foam Dressing, various sizes",
+  "specs": [
+   "PU waterproof film + super absorbent layer + super absorbent foam layer +mesh silicone adhesive layer + silicone release paper. Good for chronic and acute wounds with moderate to high exuding, and for the prevention and treatment of pressure ulcers."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "PU Foam Dressing, various sizes",
+  "specs": [
+   "With/without PU film backing, and absorbent PU foam. Good for absorbing exudate from the wound surface, maintaining a moist healing environment, and accelerating wound healing."
+  ]
+ },
+ {
+  "route": "/Wound",
+  "section": null,
+  "name": "Wound Closure Strips, various sizes",
+  "specs": [
+   "Consisting of adhesive tape, a pair of polypropylene hasp and ribbons, or non-woven fabric. Good for a non-invasive closure of a wound and to encourage a tight closure for early and successful healing."
+  ]
+ },
+ {
+  "route": "/Tape",
+  "section": null,
+  "name": "Zinc Oxide Adhesive Plaster, BP/HQ, CE",
+  "specs": [
+   "water-impermeable/permeable, white or skin coloured tapes coated with zinc oxide adhesive plaster (with rubber) or coated with zinc oxide hot melt plaster or acrylic acid adhesive plaster, rolled on plastic spool with/without plastic cover(sleeve), or the tapes with zig-zag cut edges rolled on a plastic core.",
+   "size: 1.25cm/2.5cm/5.0cm/7.5cm/10cm x 4.5m/5m"
+  ]
+ },
+ {
+  "route": "/Tape",
+  "section": null,
+  "name": "Zinc Oxide Perforated Plaster, BP/HQ, CE",
+  "specs": [
+   "white / skin coloured perforated tapes coated with zinc oxide hot melt plaster rolled on backing paper.",
+   "size: 10cm x 5m, 18cm x 5m"
+  ]
+ },
+ {
+  "route": "/Tape",
+  "section": null,
+  "name": "Silk Adhesive Plaster, BP/HQ, CE",
+  "specs": [
+   "white colour tape coated with acrylic acid adhesive rolled on plastic core.",
+   "size: 2.5cm/5cm/7.5cm/10cm x 9.1m/5m"
+  ]
+ },
+ {
+  "route": "/Tape",
+  "section": null,
+  "name": "PE Adhesive Tape, BP/HQ, CE",
+  "specs": [
+   "transparent tape, micro-perforated, coated with hot melt adhesive plaster or acrylic acid adhesive plaster, rolled on a plastic core.",
+   "size: 1.25cm/2.5cm/5cm/7.5cm x 5m/9.1m"
+  ]
+ },
+ {
+  "route": "/Tape",
+  "section": null,
+  "name": "Non-Woven Adhesive Tape, BP/HQ,CE",
+  "specs": [
+   "non-woven tape coated with hot melt adhesive plaster or acrylic acid adhesive plaster, rolled on a plastic core.",
+   "size: 1.25cm/2.5cm/5cm/7.5cm x 5m/9.1m"
+  ]
+ },
+ {
+  "route": "/Tape",
+  "section": null,
+  "name": "Silicone Adhesive Tape, BP/HQ, CE",
+  "specs": [
+   "transparent PU tape coated with silicone gel, rolled on a plastic spool.",
+   "size: 1.9cm/2.5cm/5cm x 1.5m/5m",
+   "good for use on patients where the skin condition is poor, sensitive, fragile, or need to replace the dressing in the same skin place, such as the patients need radiation therapy, chemotherapy, dialysis, new-born baby and also the infant; applicable to variety of in-dwelling catheters, electrodes, or other external fixation that requires gentle but robust skin protection and adhesion; protect the skin which have the risk of ulcer of catheters, or the skin need to be radiation therapy. can not be used with oxidant, such as hypochlorite solution and hydrogen peroxide solution; the patients who are allergic to silicone should be use with caution."
+  ]
+ },
+ {
+  "route": "/Glown",
+  "section": null,
+  "name": "Non-Woven Surgical Gown, CE",
+  "specs": [
+   "size: S/M/L/XL/XXL"
+  ]
+ },
+ {
+  "route": "/Glown",
+  "section": null,
+  "name": "Non-Woven Isolation Gown, CE",
+  "specs": [
+   "size: S/M/L/XL/XXL"
+  ]
+ },
+ {
+  "route": "/Glown",
+  "section": null,
+  "name": "Non-Woven Face Mask, BFE≥99%, 3-ply",
+  "specs": [
+   "with 2 ear loops or with 4 ties, size: 17.5cmx9.5cm (open size: 17.5cmx17.5cm)"
+  ]
+ },
+ {
+  "route": "/Glown",
+  "section": null,
+  "name": "KN95 Face Mask",
+  "specs": [
+   "Non-woven fabric, size:10.5 x 16.5cm"
+  ]
+ },
+ {
+  "route": "/Glown",
+  "section": null,
+  "name": "Paper Face Mask, 2-ply",
+  "specs": []
+ },
+ {
+  "route": "/Glown",
+  "section": null,
+  "name": "Emergency Blanket",
+  "specs": []
+ }
+]

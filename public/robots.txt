@@ -1,5 +1,9 @@
 # https://www.robotstxt.org/robotstxt.html
+# All crawlers, including AI assistants and AI search (GPTBot, OAI-SearchBot,
+# ChatGPT-User, ClaudeBot, Claude-SearchBot, PerplexityBot, Google-Extended,
+# Applebot-Extended, Bingbot), are welcome to read this site.
 User-agent: *
-Disallow:
+Allow: /
 
 Sitemap: https://lu-med.com/sitemap.xml
+# LLM-readable summary and full catalog: https://lu-med.com/llms.txt

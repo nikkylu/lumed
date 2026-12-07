@@ -17,9 +17,10 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d build",
     "start": "react-scripts start",
-    "build": "react-scripts build && node scripts/prerender.js",
+    "build": "node scripts/extract-products.js && react-scripts build && node scripts/prerender.js",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "prestart": "node scripts/extract-products.js"
   },
   "eslintConfig": {
     "extends": [

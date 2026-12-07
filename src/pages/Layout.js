@@ -3,6 +3,7 @@ import { useState, useEffect } from "react";
 import "./Layout.css";
 import logo from "../sources/logo.png";
 import seo from "../seo.json";
+import SearchBox from "./SearchBox";
 
 function setHead(pathname) {
   const route = pathname.replace(/\/+$/, "") || "/";
@@ -32,6 +33,41 @@ const Layout = () => {
     setHead(location.pathname);
   }, [location.pathname]);
 
+  // Coming from the search box: scroll to and flash the chosen product.
+  useEffect(() => {
+    const find = location.state && location.state.find;
+    if (!find) return;
+    const norm = (t) => t.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+    const target = norm(find);
+    let cancelled = false;
+    const id = requestAnimationFrame(() => {
+      const el = [...document.querySelectorAll(".Home-s, .Home-sl")].find((n) =>
+        norm(n.textContent).startsWith(target)
+      );
+      if (!el) return;
+      const card = el.closest(".Home-con") || el;
+      const jump = (behavior) => !cancelled && card.scrollIntoView({ behavior, block: "center" });
+      jump("auto");
+      card.classList.remove("search-hit");
+      void card.offsetWidth;
+      card.classList.add("search-hit");
+      // Images above the card load after this and push it down; re-centre once they have.
+      const pending = [...document.querySelectorAll(".site-main img")].filter(
+        (img) => !img.complete && card.compareDocumentPosition(img) & Node.DOCUMENT_POSITION_PRECEDING
+      );
+      if (pending.length) {
+        Promise.race([
+          Promise.all(pending.map((img) => new Promise((r) => img.addEventListener("load", r, { once: true }) || img.addEventListener("error", r, { once: true })))),
+          new Promise((r) => setTimeout(r, 2500)),
+        ]).then(() => jump("smooth"));
+      }
+    });
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(id);
+    };
+  }, [location.key, location.state]);
+
   return (
     <div className="site">
       <header className="site-header">
@@ -43,6 +79,8 @@ const Layout = () => {
               <span className="brand__tagline">Medical Devices &amp; Dressings</span>
             </span>
           </Link>
+
+          <SearchBox onNavigate={() => setMenuOpen(false)} />
 
           <button
             className={`nav-toggle ${menuOpen ? "is-open" : ""}`}
